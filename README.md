@@ -498,7 +498,7 @@ Yuchun Miao, Sen Zhang, Liang Ding, Rong Bao, Lefei Zhang, Dacheng Tao\\\
 
 ## 6. Applications (RL)
 
-**InfoBot: Transfer and Exploration via the Information Bottleneck** \[[paper](https://openreview.net/forum?id=rJg8yhAqKm)] \[[code](https://github.com/maximecb/gym-minigrid) ⭐ 2,546 | 🐛 33 | 🌐 Python | 📅 2026-11-28]\
+**InfoBot: Transfer and Exploration via the Information Bottleneck** \[[paper](https://openreview.net/forum?id=rJg8yhAqKm)] \[[code](https://github.com/maximecb/gym-minigrid) ⭐ 2,547 | 🐛 29 | 🌐 Python | 📅 2026-11-30]\
 Anirudh Goyal, Riashat Islam, DJ Strouse, Zafarali Ahmed, Hugo Larochelle, Matthew Botvinick, Yoshua Bengio, Sergey Levine\
 *ICLR, 2019*
 
@@ -876,7 +876,7 @@ Johannes Fischer, Ömer Sahin Tas\
 Steven Kleinegesse, Michael U. Gutmann\
 *ICML, 2020* <br>
 
-**FR-Train: A Mutual Information-Based Approach to Fair and Robust Training** \[[link](https://proceedings.mlr.press/v119/roh20a.html)] \[[code](https://github.com/yuji-roh/fr-train) ⭐ 13 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2021-06-03] \
+**FR-Train: A Mutual Information-Based Approach to Fair and Robust Training** \[[link](https://proceedings.mlr.press/v119/roh20a.html)] \[[code](https://github.com/yuji-roh/fr-train) ⭐ 13 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2021-06-03] \
 Yuji Roh, Kangwook Lee, Steven Whang, Changho Suh\
 *ICML, 2020* <br>
 
@@ -962,4 +962,4 @@ If you would like to cite this repository 🐣:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
