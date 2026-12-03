@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-12-02T05:43:16.807Z",
+    "last_updated": "2026-12-03T10:10:40.466Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a curated list for Information Bottleneck Principle, in memory of Professor Naftali Tishby.",
@@ -13,7 +13,7 @@
       "open_issues": 0,
       "owner": "ZIYU-DEEP",
       "repo": "Awesome-Information-Bottleneck",
-      "stars": 404,
+      "stars": 405,
       "topics": [
         "awesome-list",
         "deep-learning",

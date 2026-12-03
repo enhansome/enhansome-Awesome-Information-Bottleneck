@@ -498,7 +498,7 @@ Yuchun Miao, Sen Zhang, Liang Ding, Rong Bao, Lefei Zhang, Dacheng Tao\\\
 
 ## 6. Applications (RL)
 
-**InfoBot: Transfer and Exploration via the Information Bottleneck** \[[paper](https://openreview.net/forum?id=rJg8yhAqKm)] \[[code](https://github.com/maximecb/gym-minigrid) ⭐ 2,548 | 🐛 24 | 🌐 Python | 📅 2026-12-01]\
+**InfoBot: Transfer and Exploration via the Information Bottleneck** \[[paper](https://openreview.net/forum?id=rJg8yhAqKm)] \[[code](https://github.com/maximecb/gym-minigrid) ⭐ 2,548 | 🐛 25 | 🌐 Python | 📅 2026-12-01]\
 Anirudh Goyal, Riashat Islam, DJ Strouse, Zafarali Ahmed, Hugo Larochelle, Matthew Botvinick, Yoshua Bengio, Sergey Levine\
 *ICLR, 2019*
 
@@ -642,7 +642,7 @@ Ziv Goldfeld, Kristjan Greenewald\
 Qing Guo, Junya Chen, Dong Wang, Yuewei Yang, Xinwei Deng, Lawrence Carin, Fan Li, Chenyang Tao\
 *ICLR, 2022* <br>
 
-**Assessing Neural Network Representations During Training Using Noise-Resilient `Diffusion Spectral Entropy`** \[[link](https://arxiv.org/abs/2312.04823)] \[[code](https://github.com/ChenLiu-1996/DiffusionSpectralEntropy) ⭐ 17 | 🐛 1 | 🌐 Python | 📅 2026-02-14]\
+**Assessing Neural Network Representations During Training Using Noise-Resilient `Diffusion Spectral Entropy`** \[[link](https://arxiv.org/abs/2312.04823)] \[[code](https://github.com/ChenLiu-1996/DiffusionSpectralEntropy) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2026-02-14]\
 Danqi Liao\*, Chen Liu\*, Benjamin W Christensen, Alexander Tong, Guillaume Huguet, Guy Wolf, Maximilian Nickel, Ian Adelstein, Smita Krishnaswamy\
 *ICML Workshop, 2023*
 
@@ -864,7 +864,7 @@ Fan-Yun Sun, Jordan Hoffman, Vikas Verma, Jian Tang\
 Lingpeng Kong, Cyprien de Masson d'Autume, Lei Yu, Wang Ling, Zihang Dai, Dani Yogatama\
 *ICLR, 2020* <br>
 
-**CLUB: A Contrastive Log-ratio Upper Bound of Mutual Information** \[[link](https://proceedings.mlr.press/v119/cheng20b.html)] \[[code](https://github.com/Linear95/CLUB) ⭐ 363 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2024-05-10] \
+**CLUB: A Contrastive Log-ratio Upper Bound of Mutual Information** \[[link](https://proceedings.mlr.press/v119/cheng20b.html)] \[[code](https://github.com/Linear95/CLUB) ⭐ 362 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2024-05-10] \
 Pengyu Cheng, Weituo Hao, Shuyang Dai, Jiachang Liu, Zhe Gan, Lawrence Carin\
 *ICML, 2020* <br>
 
@@ -962,4 +962,4 @@ If you would like to cite this repository 🐣:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
